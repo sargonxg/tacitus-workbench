@@ -18,9 +18,13 @@ export default function CollectionSearch(){
     <p>Search exact source blocks across 32 index shards. This separate source index produces no native capsule, semantic graph, generated answer or reviewed claim. The native capsules contain bounded, assistant-authored unreviewed proposals. The ten method proposals are not retrieved by the core.</p>
     <p>This search uses the full modern collection without a historical cutoff. Dates, unknown validity, retrospective memoir evidence, source rights and omissions remain in the complete response. Read the collection's <a href="/notices/expanded-RIGHTS.md">source rights</a>.</p>
     <label>Lexical question<input value={question} disabled={busy} maxLength={2000} onChange={e=>{setQuestion(e.target.value);setRaw('');setError('');}}/></label>
-    <button disabled={busy||!question.trim()} onClick={()=>void search()}>Search all 622 sources</button><p role="status">{busy?'Searching source blocks…':error}</p>
+    <button disabled={busy||!question.trim()} onClick={()=>void search()}>Search all 622 sources</button>
+    <p role="status">{busy?'Searching source blocks…':''}</p>
+    {error&&<p role="alert">{error}</p>}
     {result&&<><p>{result.status}. {result.receipt.indexed_sources} sources; {result.receipt.visited_shards} shards visited; {result.receipt.included_blocks} included blocks; {result.receipt.omitted_blocks} omitted blocks. Full output is bounded to 32,768 UTF-8 bytes.</p>
-      {result.warnings.map(w=><p key={w}>{w}</p>)}<button onClick={download}>Export exact lexical source JSON</button>
+      {result.warnings.map(w=><p key={w}>{w}</p>)}
+      {result.excerpts.length===0&&<p>No source blocks matched this lexical question. Omitted blocks, warnings and provenance remain in the full response below; this is not a native capsule or reviewed claim set.</p>}
+      <button onClick={download}>Export exact lexical source JSON</button>
       {result.excerpts.map((e,i)=>{const source=result.source_metadata[e.revision];return <article key={`${e.block_id}-${i}`}><h3>{source.title}</h3><blockquote>{e.text}</blockquote><p>{e.locator} · UTF-8 bytes [{e.start}, {e.end}) · {source.rights_id}</p><p>{source.historical_availability_warning}</p></article>;})}
       <details><summary>Full unchanged lexical response, provenance and omissions</summary><pre>{raw}</pre></details></>}
   </section>;
