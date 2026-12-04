@@ -10,6 +10,7 @@ test("semantic exploration lazily inspects real sources, prepares bounded contex
     [
       "node_modules/vite/bin/vite.js",
       "preview",
+      "--bypass-lock",
       "--config",
       "vite.showcase.config.mjs",
       "--host",

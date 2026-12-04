@@ -10,6 +10,7 @@ test("static explorer inspects layers, retains exact exports and refuses invalid
     [
       "node_modules/vite/bin/vite.js",
       "preview",
+      "--bypass-lock",
       "--config",
       "vite.showcase.config.mjs",
       "--host",

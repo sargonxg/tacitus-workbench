@@ -11,6 +11,7 @@ test("static research reader escapes records, exports original bytes and preserv
     [
       "node_modules/vite/bin/vite.js",
       "preview",
+      "--bypass-lock",
       "--config",
       "vite.showcase.config.mjs",
       "--host",
