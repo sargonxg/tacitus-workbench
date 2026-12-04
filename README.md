@@ -1,5 +1,8 @@
 # TACITUS Workbench
 
+> **Security status:** this repository currently has open Dependabot advisories (~6; dependency tree (Vite high was addressed; remaining alerts need review)). Review Dependabot PRs before production reuse; do not treat a green local test suite as a cleared dependency posture.
+
+
 [![CI](https://github.com/sargonxg/tacitus-workbench/actions/workflows/interface.yml/badge.svg)](https://github.com/sargonxg/tacitus-workbench/actions/workflows/interface.yml)
 
 ## What this is
