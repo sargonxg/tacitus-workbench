@@ -1,5 +1,7 @@
 # TACITUS Workbench
 
+[![CI](https://github.com/sargonxg/tacitus-workbench/actions/workflows/interface.yml/badge.svg)](https://github.com/sargonxg/tacitus-workbench/actions/workflows/interface.yml)
+
 ## What this is
 
 A local evidence workbench for policy researchers that reopens bounded Context and research-selection exports without hiding source passages, qualifications or omissions.
