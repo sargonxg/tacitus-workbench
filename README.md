@@ -1,6 +1,6 @@
 # TACITUS Workbench
 
-> **Security status:** this repository currently has open Dependabot advisories (~6; dependency tree (Vite high was addressed; remaining alerts need review)). Review Dependabot PRs before production reuse; do not treat a green local test suite as a cleared dependency posture.
+> **Security status:** Vite was bumped to clear the high `launch-editor` advisory; `npm audit` in `apps/workbench` currently reports 0 vulnerabilities. If GitHub Dependabot still shows older alerts, re-run/dismiss after the latest `main` sync.
 
 
 [![CI](https://github.com/sargonxg/tacitus-workbench/actions/workflows/interface.yml/badge.svg)](https://github.com/sargonxg/tacitus-workbench/actions/workflows/interface.yml)
