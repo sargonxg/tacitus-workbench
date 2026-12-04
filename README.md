@@ -1,5 +1,27 @@
 # TACITUS Workbench
 
+## What this is
+
+A local evidence workbench for policy researchers that reopens bounded Context and research-selection exports without hiding source passages, qualifications or omissions.
+
+## Who it is for
+
+- Policy and political researchers reviewing evidence packets.
+- Engineers auditing deterministic local inspection workflows.
+- Teams validating read-only review modes separate from native execution.
+
+## 3-command quickstart
+
+```sh
+cd apps/workbench
+npm ci --ignore-scripts --registry=https://registry.npmjs.org
+npm run build:showcase && npm run preview:showcase
+```
+
+Open `http://127.0.0.1:8767/`.
+
+Key links: [Context explorer](apps/workbench/docs/context-explorer.md) · [Policy workflow reader](apps/workbench/docs/policy-workflow.md) · [Research-selection reader](apps/workbench/docs/research-selection-reader.md) · [Verified tour](docs/TOUR.md)
+
 <!-- tacitus-practical-entry -->
 ## Purpose, code and a playable introduction
 
@@ -87,6 +109,7 @@ npm run preview:showcase
 
 Run these npm commands from `apps/workbench`; the repository root has no
 `package.json`. The `npm test` pretest builds the local interface, static viewer and policy/language desk (`build`, `build:showcase`, `build:policy`) before running the suite. These are separate artifacts.
+On a clean machine, run `npx playwright install chromium` once before `npm test`.
 Component imports include `.tsx` where model modules differ only in letter case,
 so Windows resolves the component rather than the similarly named data module.
 

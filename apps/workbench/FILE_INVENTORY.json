@@ -1961,6 +1961,12 @@
       "bytes": 2230
     },
     {
+      "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
+      "path": "tests/docs-links.test.mjs",
+      "sha256": "0085e6d3ebc525c432c25d45f9c5c23781cd01b47597326ce85580a1197ac04c",
+      "bytes": 1145
+    },
+    {
       "origin": "Independent Workbench research-selection implementation; existing application rights retained",
       "path": "tests/fixtures/research-selection-contract.json",
       "sha256": "ac8d36f684210b10032c81fda117e3929e4832091814a605d170225fc328aff9",
