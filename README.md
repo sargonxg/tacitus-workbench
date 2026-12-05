@@ -25,7 +25,7 @@ npm run build:showcase && npm run preview:showcase
 
 Open `http://127.0.0.1:8767/`.
 
-Key links: [Context explorer](apps/workbench/docs/context-explorer.md) · [Policy workflow reader](apps/workbench/docs/policy-workflow.md) · [Research-selection reader](apps/workbench/docs/research-selection-reader.md) · [Verified tour](docs/TOUR.md)
+Key links: [**Golden path** (KP → citations beside sources)](docs/GOLDEN_PATH.md) · [Context explorer](apps/workbench/docs/context-explorer.md) · [Policy workflow reader](apps/workbench/docs/policy-workflow.md) · [Research-selection reader](apps/workbench/docs/research-selection-reader.md) · [Verified tour](docs/TOUR.md)
 
 <!-- tacitus-practical-entry -->
 ## Purpose, code and a playable introduction
@@ -58,7 +58,9 @@ See [operational architecture and release readiness](docs/OPERATIONAL_ARCHITECTU
 
 ## Inspect a real model-assisted policy draft
 
-The new [Policy briefing reader](apps/workbench/docs/policy-workflow.md) opens results from the [public policy pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/tree/main/reference-pipeline). Inspect a recorded two-step evidence-inspection agent, follow each draft item to its exact quotations, and review qualifications the draft does not repeat. Model usage and the review boundary remain visible.
+**Start here for the cross-repo showcase:** [docs/GOLDEN_PATH.md](docs/GOLDEN_PATH.md) (links the Knowledge Pipeline Syria build to this Policy briefing reader). Upstream script: [KP `golden_path_syria.sh`](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/reference-pipeline/scripts/golden_path_syria.sh).
+
+The [Policy briefing reader](apps/workbench/docs/policy-workflow.md) opens results from the [public policy pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/tree/main/reference-pipeline). Inspect a recorded two-step evidence-inspection agent, follow each draft item to its exact quotations, and review qualifications the draft does not repeat. Model usage and the review boundary remain visible.
 
 ![Actual historical Syria policy draft and evidence](apps/workbench/docs/images/policy-workflow-desktop.png)
 
