@@ -9,6 +9,14 @@ Upstream (build + recorded agent replay, zero live provider calls):
 
 Import target: `workflow-result.json` (`tacitus-policy-workflow/1`), also shipped here as `apps/workbench/public/examples/syria-policy-workflow.json`.
 
+## One-shot helper
+
+```sh
+bash scripts/demo_golden_path.sh
+```
+
+Builds the showcase and prints the Policy briefing URL (`?mode=workflow`).
+
 ## Commands verified in this environment
 
 From the Workbench repository root:

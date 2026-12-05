@@ -224,6 +224,8 @@ The optional [offline harness](tools/offline-eval/README.md) freezes one identic
 
 ## Rights and limits
 
+This repository has **no LICENSE file** and grants **no** SPDX open-source license. Reuse is governed by [RIGHTS.md](RIGHTS.md) and application boundaries — GitHub’s “None” license detection is intentional, not an omission to invent.
+
 [RIGHTS.md](RIGHTS.md) and [application boundaries](apps/workbench/APPLICATION_RIGHTS.md) remain in effect. Original eligible application modules retain reserved rights. Apache core/patch notices and FRUS/Gutenberg source terms are preserved; no new legal terms or application license is introduced. Lichnowsky's public-domain status is USA-specific, with Gutenberg distribution/trademark conditions retained.
 
 The server binds loopback only and live operations require explicit opt-in. Native timestamps describe modern ingestion, not what a diplomat knew in 1914. Assertions, comparisons and metadata cautions remain unreviewed. Byte fidelity, local retrieval and historical filtering tests establish no answer-quality gains or production readiness. This workbench provides no hosting, accounts, payment, deployment or shared authorization service.

@@ -208,6 +208,16 @@ function App() {
             <a href="./notices/RIGHTS.md">Source rights & qualifications ↗</a>
           </aside>
         </section>
+        {mode === "native" ? (
+          <p className="showcase-status" role="note">
+            First inspect surface for auditors: open{" "}
+            <button type="button" onClick={() => setMode("workflow")}>
+              Policy briefing
+            </button>{" "}
+            (or <code>?mode=workflow</code>) → <strong>Load recorded Syria briefing</strong>{" "}
+            to see citations beside sources. Native Context below is a separate July 1914 exercise.
+          </p>
+        ) : null}
         <nav className="showcase-format-switch" aria-label="Context format">
           <button
             aria-pressed={mode === "native"}
