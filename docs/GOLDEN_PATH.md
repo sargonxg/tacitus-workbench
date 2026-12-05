@@ -1,6 +1,8 @@
 # Golden path · Knowledge Pipeline → Policy briefing
 
-Inspect the advantage of citations beside sources: open a recorded Syria negotiation-policy draft from the [TACITUS Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open) and follow each claim to its exact quotation and qualifications.
+Inspect the advantage of citations beside sources: open a recorded Syria negotiation-policy draft from the [TACITUS Knowledge Pipeline](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open) and follow each claim to its exact quotation and qualifications. Short advantage statement: [ADVANTAGE.md](ADVANTAGE.md).
+
+First-screen note: the showcase defaults to Native Context. Use `?mode=workflow` or the **Policy briefing** tab, then **Load recorded Syria briefing**.
 
 Upstream (build + recorded agent replay, zero live provider calls):  
 [KP `docs/GOLDEN_PATH.md`](https://github.com/sargonxg/TACITUS-Knowledge-Pipeline-open/blob/main/docs/GOLDEN_PATH.md) · script `reference-pipeline/scripts/golden_path_syria.sh`

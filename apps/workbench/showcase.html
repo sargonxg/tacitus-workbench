@@ -5,11 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Inspect the sources, assertions, ontology, dates and omissions inside a TACITUS policy context."
+      content="Inspect TACITUS contexts: Native Context, research selection, or Policy briefing (?mode=workflow) with the recorded Syria draft beside exact citations."
     />
     <title>TACITUS · Context explorer</title>
   </head>
   <body>
+    <noscript>
+      <p>
+        Enable JavaScript to open the Context explorer. For the Syria policy
+        draft (citations beside sources), serve this build and open
+        <code>?mode=workflow</code>, then choose Policy briefing → Load recorded
+        Syria briefing. See <code>docs/ADVANTAGE.md</code> and
+        <code>docs/GOLDEN_PATH.md</code>.
+      </p>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/showcase.tsx"></script>
   </body>

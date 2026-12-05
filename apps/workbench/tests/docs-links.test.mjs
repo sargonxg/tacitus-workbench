@@ -6,7 +6,12 @@ import { fileURLToPath } from "node:url";
 
 const here = fileURLToPath(new URL(".", import.meta.url));
 const repoRoot = resolve(here, "../../..");
-const docsToCheck = [resolve(repoRoot, "README.md"), resolve(repoRoot, "docs/TOUR.md")];
+const docsToCheck = [
+  resolve(repoRoot, "README.md"),
+  resolve(repoRoot, "docs/TOUR.md"),
+  resolve(repoRoot, "docs/ADVANTAGE.md"),
+  resolve(repoRoot, "docs/GOLDEN_PATH.md"),
+];
 const linkPattern = /\[[^\]]+\]\(([^)]+)\)/g;
 
 test("README and TOUR relative links resolve", () => {

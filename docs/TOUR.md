@@ -17,7 +17,7 @@ npm run build:showcase
 npm run preview:showcase
 ```
 
-Open `http://127.0.0.1:8767/`.
+Open `http://127.0.0.1:8767/`. Default landing is Native Context (July 1914). For the Syria policy draft, open `http://127.0.0.1:8767/?mode=workflow` or choose **Policy briefing**, then **Load recorded Syria briefing**. Why that path matters: [ADVANTAGE.md](ADVANTAGE.md) · [GOLDEN_PATH.md](GOLDEN_PATH.md).
 
 ## 3) Build and run recorded mode
 
@@ -38,6 +38,8 @@ node scripts/verify-inventory.mjs
 
 ## Related guides
 
+- [Advantage: citations beside sources](ADVANTAGE.md)
+- [Golden path · KP → Policy briefing](GOLDEN_PATH.md)
 - [Context explorer](../apps/workbench/docs/context-explorer.md)
 - [Policy workflow reader](../apps/workbench/docs/policy-workflow.md)
 - [Operational architecture](OPERATIONAL_ARCHITECTURE.md)

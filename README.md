@@ -25,7 +25,7 @@ npm run build:showcase && npm run preview:showcase
 
 Open `http://127.0.0.1:8767/`.
 
-Key links: [**Golden path** (KP → citations beside sources)](docs/GOLDEN_PATH.md) · [Context explorer](apps/workbench/docs/context-explorer.md) · [Policy workflow reader](apps/workbench/docs/policy-workflow.md) · [Research-selection reader](apps/workbench/docs/research-selection-reader.md) · [Verified tour](docs/TOUR.md)
+Key links: [**Advantage** (citations beside sources)](docs/ADVANTAGE.md) · [**Golden path** (KP → Policy briefing)](docs/GOLDEN_PATH.md) · [Verified tour](docs/TOUR.md) · [Context explorer](apps/workbench/docs/context-explorer.md) · [Policy workflow reader](apps/workbench/docs/policy-workflow.md) · [Research-selection reader](apps/workbench/docs/research-selection-reader.md)
 
 <!-- tacitus-practical-entry -->
 ## Purpose, code and a playable introduction
