@@ -204,13 +204,14 @@
     {
       "path": "package-lock.json",
       "origin": "Fresh npm official-registry resolution in this cloud; no private website lockfile",
-      "sha256": "a62c2e489f9a86cf900e1ea73b7537f1572a2de54cd46519f3d827142a913da9",
-      "bytes": 30512
+      "sha256": "7c20cde4471bc081d4eeba6f81e240cdf4442f37d90a56c78aa3f75e0e2c30cc",
+      "bytes": 31689,
+      "portfolio_audit_previous_sha256": "a62c2e489f9a86cf900e1ea73b7537f1572a2de54cd46519f3d827142a913da9"
     },
     {
       "path": "package.json",
-      "sha256": "e242aa5ce58b8b38b73c89ebefb5400a57cae4c5f7b9f3ad292e486a65b7d577",
-      "bytes": 903,
+      "sha256": "f55cf0d388e62287c00af6a9290e42588baa1f799b7769e24d1cb1dec425cb4b",
+      "bytes": 917,
       "origin": "Independently authored in task-owned standalone directory",
       "v2_changed_from_sha256": "13454bd5207e3ad225a802ad4a3f24fe1c09120602901fb57dc0065ad62a9985",
       "context_explorer_previous_sha256": "8c4ec6f4988e0844677f5bc68923a395a20450824078a9b234a50e394794c9df",
@@ -218,7 +219,8 @@
       "readiness_2026_11_05_previous_sha256": "3005da7c1bf996c139807ded358de9a448c379e56f621b94edb068cb5bfad09c",
       "readiness_2026_11_05_note": "Quickstart and static preview command; existing provenance and rights retained.",
       "semantic_exploration_previous_sha256": "5c07c9000e2695f3a34db5ac7244545c147727e267a76c9872cf6fe24572af35",
-      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained"
+      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained",
+      "portfolio_audit_previous_sha256": "e242aa5ce58b8b38b73c89ebefb5400a57cae4c5f7b9f3ad292e486a65b7d577"
     },
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
@@ -1569,8 +1571,9 @@
     {
       "path": "showcase.html",
       "origin": "Original TACITUS context explorer, documentation or verification authored for this project",
-      "sha256": "dc6ea29a0aa92da6d2e1a3e784982d88e52d90faef808bb737c58552873d3ef9",
-      "bytes": 470
+      "sha256": "3dcdc6a04bdb27ac0aa261a260c3392ca1092c759403cba98753159b56da9def",
+      "bytes": 911,
+      "portfolio_audit_previous_sha256": "dc6ea29a0aa92da6d2e1a3e784982d88e52d90faef808bb737c58552873d3ef9"
     },
     {
       "path": "src/brief/cited-brief.mjs",
@@ -1635,10 +1638,11 @@
     {
       "path": "src/CollectionSearch.tsx",
       "origin": "Independently authored local integration; original eligible application work retains reserved-rights boundary",
-      "sha256": "744ce0da88cf731685b50efcc20d0659da4f7836e35dca55c936a88336d33e0a",
-      "bytes": 3340,
+      "sha256": "115cdd803ae6da9ff6b87143fde3cda79a6f3de92d094f7822dcf648b0522a42",
+      "bytes": 3608,
       "onboarding_base_sha256": "7cbab27c5697964d3d41bc79f94d89b7c8acdc8a9b191d698f5e2248df3e816f",
-      "onboarding_change": "Product start guide, focus target, or native sample static MIME support"
+      "onboarding_change": "Product start guide, focus target, or native sample static MIME support",
+      "portfolio_audit_previous_sha256": "744ce0da88cf731685b50efcc20d0659da4f7836e35dca55c936a88336d33e0a"
     },
     {
       "path": "src/context/context.css",
@@ -1786,8 +1790,8 @@
     },
     {
       "path": "src/main.tsx",
-      "sha256": "24adc6bae2dd6ae3ec580fed3c43f71babb125000d9f6366c2b1a3df3de5ba0a",
-      "bytes": 12900,
+      "sha256": "53bee77f3adb6684a98b4f79bd650674972bc1eb42b46a5bf7c3cb971c469452",
+      "bytes": 13029,
       "origin": "Independently authored in task-owned standalone directory",
       "v2_changed_from_sha256": "28400f4627a5464ca76d05fda24c6aca3587fcb1122860a58473b7ccfc85ddaa",
       "pr3_sha256": "c5315d5aa7817be738c031e066abcb31176593aca5ed82b04dfea0b12419f93f",
@@ -1798,7 +1802,8 @@
       "onboarding_change": "Product start guide, focus target, or native sample static MIME support",
       "context_explorer_previous_sha256": "544bb4c8865ff0b32fd99309047ef33e7e474ee2b1915b8720b33b7383091b95",
       "semantic_exploration_previous_sha256": "2b07de71d86b8621012f0879ecdba4d62e2d6c0d0b714923a19bf799a714fba7",
-      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained"
+      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained",
+      "portfolio_audit_previous_sha256": "24adc6bae2dd6ae3ec580fed3c43f71babb125000d9f6366c2b1a3df3de5ba0a"
     },
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
@@ -1905,12 +1910,13 @@
     {
       "path": "src/showcase.tsx",
       "origin": "Original TACITUS context explorer, documentation or verification authored for this project",
-      "sha256": "875bd2511a12df904dd4ab1499da59a2cb935f5ef9032abc8176ff9d7d5e0cd0",
-      "bytes": 13983,
+      "sha256": "cfefbfa67ed0bc38a2d3a1297e0562078cd80155f5f14b13a7291f44dc0ecf5f",
+      "bytes": 14487,
       "research_selection_previous_sha256": "7260b2ba1b9a8859508b1096f5ec735c5a2dfb792cc2587fb28a010e6ba8d321",
       "research_selection_note": "Updated for the separate bounded research-selection reader and documented setup",
       "semantic_exploration_previous_sha256": "b063608e328f0715e4c99c6dd57be653dcf0582bfa59218dd8b5b19692a56eec",
-      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained"
+      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained",
+      "portfolio_audit_previous_sha256": "875bd2511a12df904dd4ab1499da59a2cb935f5ef9032abc8176ff9d7d5e0cd0"
     },
     {
       "path": "src/style.css",
@@ -1963,8 +1969,9 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "tests/docs-links.test.mjs",
-      "sha256": "0085e6d3ebc525c432c25d45f9c5c23781cd01b47597326ce85580a1197ac04c",
-      "bytes": 1145
+      "sha256": "271b8ed178dcf52c489de0044016e395fd194fee009fec34db8382b455e4a049",
+      "bytes": 1238,
+      "portfolio_audit_previous_sha256": "0085e6d3ebc525c432c25d45f9c5c23781cd01b47597326ce85580a1197ac04c"
     },
     {
       "origin": "Independent Workbench research-selection implementation; existing application rights retained",
@@ -1992,8 +1999,9 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "tests/language-review-browser.test.mjs",
-      "sha256": "e96fd5b6b7a2312cd30752511f34534b07511fb9dcc905bc217ea5b54cc24f3f",
-      "bytes": 4717
+      "sha256": "0eade49def5abf23928be3fa52b6d9698c85baf3b9ab1916289bdb4bede262e4",
+      "bytes": 4733,
+      "portfolio_audit_previous_sha256": "e96fd5b6b7a2312cd30752511f34534b07511fb9dcc905bc217ea5b54cc24f3f"
     },
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
@@ -2064,8 +2072,9 @@
     {
       "origin": "Independent Workbench research-selection implementation; existing application rights retained",
       "path": "tests/research-selection-browser.test.mjs",
-      "sha256": "e33949e0f0183ff22af314786153bb2a77e2d7b9458126d213f9a96e7553c5b2",
-      "bytes": 7024
+      "sha256": "7de8342f37ae8bfbe27d2eca77d43a0e7d264005ccecf6b3889c1f9d3c871f64",
+      "bytes": 7047,
+      "portfolio_audit_previous_sha256": "e33949e0f0183ff22af314786153bb2a77e2d7b9458126d213f9a96e7553c5b2"
     },
     {
       "origin": "Independent Workbench research-selection implementation; existing application rights retained",
@@ -2082,10 +2091,11 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "tests/semantic-explorer-browser.test.mjs",
-      "sha256": "0e7efa13bf1333f43e54435b7e7c6ceb78188f94a2921dcd287263b7a9896950",
-      "bytes": 11018,
+      "sha256": "9cf72f4bb8e3084e24974fd25aab06c1eaacce7815c6d1574e39440cfd80ab9a",
+      "bytes": 11041,
       "semantic_exploration_previous_sha256": "026bf68b338905a4460496c18e857ce03e08e3c792998f8a9cdad0a4193f1766",
-      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained"
+      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained",
+      "portfolio_audit_previous_sha256": "0e7efa13bf1333f43e54435b7e7c6ceb78188f94a2921dcd287263b7a9896950"
     },
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
@@ -2106,9 +2116,10 @@
     {
       "path": "tests/showcase-browser.test.mjs",
       "origin": "Original TACITUS context explorer, documentation or verification authored for this project",
-      "sha256": "b5c689a8de1efa3f89cf2dc5041b1ae1b18b90715709b3a890759de7c7ec80eb",
-      "bytes": 5779,
-      "keyboard_access_previous_sha256": "865e875459b1eef0a0d82fed06781d5496f0bf232c51460f3dcb99a36ffaaab0"
+      "sha256": "f9a714b254c7e5ae420a79c24b52a76021cbed6579790ca9c534e490b1ae3e49",
+      "bytes": 5802,
+      "keyboard_access_previous_sha256": "865e875459b1eef0a0d82fed06781d5496f0bf232c51460f3dcb99a36ffaaab0",
+      "portfolio_audit_previous_sha256": "b5c689a8de1efa3f89cf2dc5041b1ae1b18b90715709b3a890759de7c7ec80eb"
     },
     {
       "path": "tsconfig.json",
