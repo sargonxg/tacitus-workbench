@@ -1790,8 +1790,8 @@
     },
     {
       "path": "src/main.tsx",
-      "sha256": "24adc6bae2dd6ae3ec580fed3c43f71babb125000d9f6366c2b1a3df3de5ba0a",
-      "bytes": 12900,
+      "sha256": "53bee77f3adb6684a98b4f79bd650674972bc1eb42b46a5bf7c3cb971c469452",
+      "bytes": 13029,
       "origin": "Independently authored in task-owned standalone directory",
       "v2_changed_from_sha256": "28400f4627a5464ca76d05fda24c6aca3587fcb1122860a58473b7ccfc85ddaa",
       "pr3_sha256": "c5315d5aa7817be738c031e066abcb31176593aca5ed82b04dfea0b12419f93f",
@@ -1802,7 +1802,8 @@
       "onboarding_change": "Product start guide, focus target, or native sample static MIME support",
       "context_explorer_previous_sha256": "544bb4c8865ff0b32fd99309047ef33e7e474ee2b1915b8720b33b7383091b95",
       "semantic_exploration_previous_sha256": "2b07de71d86b8621012f0879ecdba4d62e2d6c0d0b714923a19bf799a714fba7",
-      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained"
+      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained",
+      "portfolio_audit_previous_sha256": "24adc6bae2dd6ae3ec580fed3c43f71babb125000d9f6366c2b1a3df3de5ba0a"
     },
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
@@ -1909,12 +1910,13 @@
     {
       "path": "src/showcase.tsx",
       "origin": "Original TACITUS context explorer, documentation or verification authored for this project",
-      "sha256": "875bd2511a12df904dd4ab1499da59a2cb935f5ef9032abc8176ff9d7d5e0cd0",
-      "bytes": 13983,
+      "sha256": "cfefbfa67ed0bc38a2d3a1297e0562078cd80155f5f14b13a7291f44dc0ecf5f",
+      "bytes": 14487,
       "research_selection_previous_sha256": "7260b2ba1b9a8859508b1096f5ec735c5a2dfb792cc2587fb28a010e6ba8d321",
       "research_selection_note": "Updated for the separate bounded research-selection reader and documented setup",
       "semantic_exploration_previous_sha256": "b063608e328f0715e4c99c6dd57be653dcf0582bfa59218dd8b5b19692a56eec",
-      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained"
+      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained",
+      "portfolio_audit_previous_sha256": "875bd2511a12df904dd4ab1499da59a2cb935f5ef9032abc8176ff9d7d5e0cd0"
     },
     {
       "path": "src/style.css",
@@ -1967,8 +1969,9 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "tests/docs-links.test.mjs",
-      "sha256": "0085e6d3ebc525c432c25d45f9c5c23781cd01b47597326ce85580a1197ac04c",
-      "bytes": 1145
+      "sha256": "271b8ed178dcf52c489de0044016e395fd194fee009fec34db8382b455e4a049",
+      "bytes": 1238,
+      "portfolio_audit_previous_sha256": "0085e6d3ebc525c432c25d45f9c5c23781cd01b47597326ce85580a1197ac04c"
     },
     {
       "origin": "Independent Workbench research-selection implementation; existing application rights retained",
@@ -1996,8 +1999,9 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "tests/language-review-browser.test.mjs",
-      "sha256": "e96fd5b6b7a2312cd30752511f34534b07511fb9dcc905bc217ea5b54cc24f3f",
-      "bytes": 4717
+      "sha256": "0eade49def5abf23928be3fa52b6d9698c85baf3b9ab1916289bdb4bede262e4",
+      "bytes": 4733,
+      "portfolio_audit_previous_sha256": "e96fd5b6b7a2312cd30752511f34534b07511fb9dcc905bc217ea5b54cc24f3f"
     },
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
