@@ -1,0 +1,125 @@
+name: Native and collection acceptance
+on:
+  pull_request:
+    paths:
+      - 'apps/workbench/**'
+      - 'tools/local-import/**'
+      - 'examples/**'
+      - 'scripts/build-core.sh'
+      - '.github/workflows/native-acceptance.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'apps/workbench/**'
+      - 'tools/local-import/**'
+      - 'examples/**'
+      - 'scripts/build-core.sh'
+      - '.github/workflows/native-acceptance.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 9 * * 3'
+permissions:
+  contents: read
+concurrency:
+  group: native-acceptance-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      CARGO_PROFILE_DEV_DEBUG: '0'
+      CARGO_INCREMENTAL: '0'
+      CARGO_BUILD_JOBS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: apps/workbench/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned Rust toolchain
+        run: rustup toolchain install 1.95.0 --profile minimal
+      - name: Build pinned native helpers and test core
+        run: bash scripts/build-core.sh "$RUNNER_TEMP/tacitus-native-build"
+      - name: Prepare native environment
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/tacitus-native-build/core-build/target/debug/examples"
+          for pair in KNOWLEDGE_CAPTURE:knowledge_capture CAPTURE_AUTHOR:local_author BATCH_AUTHOR:batch_author; do
+            key="${pair%%:*}"
+            path="$root/${pair#*:}"
+            test -x "$path"
+            printf 'TACITUS_%s_BIN=%s\n' "$key" "$path" >> "$GITHUB_ENV"
+            printf 'TACITUS_%s_SHA256=%s\n' "$key" "$(sha256sum "$path" | cut -d ' ' -f 1)" >> "$GITHUB_ENV"
+          done
+          {
+            echo 'TACITUS_LOCAL_INSPECTOR=1'
+            echo 'TACITUS_LOCAL_AUTHORING=1'
+            echo 'TACITUS_ACCEPTANCE=1'
+            echo 'TACITUS_TEST_COLLECTION=1'
+            echo "TACITUS_TEST_ARCHIVE=$GITHUB_WORKSPACE/examples/july-1914/july-1914.native-v2.zip"
+            echo "TACITUS_TEST_IMPORTED_COLLECTIONS=$RUNNER_TEMP/tacitus-browser-fixtures"
+          } >> "$GITHUB_ENV"
+      - name: Prepare and verify both historical example bundles
+        run: |
+          python3 examples/july-1914/test_prepare_example.py
+          python3 examples/july-1914/prepare_example.py
+          python3 examples/july-1914/.data/scripts/verify_corpus.py
+          python3 examples/july-1914/.data/validation/verify_native.py --binary "$TACITUS_KNOWLEDGE_CAPTURE_BIN"
+          python3 examples/diplomacy-1914-v2/test_prepare_example.py
+          python3 examples/diplomacy-1914-v2/prepare_example.py
+          cd examples/diplomacy-1914-v2/.data
+          python3 scripts/verify_corpus.py
+          python3 scripts/verify_extended.py
+          python3 scripts/verify_expanded_native.py --binary "$TACITUS_KNOWLEDGE_CAPTURE_BIN"
+          python3 collection-adapter/collection.py build corpus-index.json lexical-index
+      - name: Run native importer acceptance and prepare browser collections
+        run: |
+          python3 -m unittest discover -s tools/local-import/tests -v
+          python3 tools/local-import/tests/prepare_browser_fixtures.py --output "$TACITUS_TEST_IMPORTED_COLLECTIONS"
+      - name: Install browser and application dependencies
+        working-directory: apps/workbench
+        run: |
+          npm ci --ignore-scripts --registry=https://registry.npmjs.org
+          npx playwright install --with-deps chromium
+      - name: Run full configured acceptance
+        working-directory: apps/workbench
+        run: |
+          set -euo pipefail
+          npm run typecheck
+          npm run build
+          npm run build:showcase
+          # Run the same pretest/build and test glob with a deterministic TAP reporter.
+          npm run pretest
+          node --test --test-reporter=tap tests/*.test.mjs 2>&1 | tee "$RUNNER_TEMP/tacitus-native-acceptance.log"
+          python3 - "$RUNNER_TEMP/tacitus-native-acceptance.log" <<'PY'
+          import re, sys
+          from pathlib import Path
+          log = Path(sys.argv[1]).read_text()
+          counts = {}
+          for key in ("tests", "pass", "fail", "cancelled", "skipped", "todo"):
+              matches = re.findall(rf"^# {key} (\d+)$", log, re.MULTILINE)
+              if not matches:
+                  raise SystemExit(f"Missing TAP summary: {key}")
+              counts[key] = int(matches[-1])
+          if not (counts["tests"] > 0 and counts["tests"] == counts["pass"]
+                  and all(counts[key] == 0 for key in ("fail", "cancelled", "skipped", "todo"))):
+              raise SystemExit(f"Incomplete native acceptance: {counts}")
+          print(f"Full native acceptance: {counts}")
+          PY
+          node scripts/verify-inventory.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-acceptance-receipt
+          path: |
+            ${{ runner.temp }}/tacitus-native-acceptance.log
+            ${{ runner.temp }}/tacitus-native-build/core-tests.log
+          if-no-files-found: warn
+          retention-days: 14
