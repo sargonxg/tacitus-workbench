@@ -95,8 +95,24 @@ jobs:
           npm run typecheck
           npm run build
           npm run build:showcase
-          npm test 2>&1 | tee "$RUNNER_TEMP/tacitus-native-acceptance.log"
-          grep -Eq '^# skipped 0$' "$RUNNER_TEMP/tacitus-native-acceptance.log"
+          # Run the same pretest/build and test glob with a deterministic TAP reporter.
+          npm run pretest
+          node --test --test-reporter=tap tests/*.test.mjs 2>&1 | tee "$RUNNER_TEMP/tacitus-native-acceptance.log"
+          python3 - "$RUNNER_TEMP/tacitus-native-acceptance.log" <<'PY'
+          import re, sys
+          from pathlib import Path
+          log = Path(sys.argv[1]).read_text()
+          counts = {}
+          for key in ("tests", "pass", "fail", "cancelled", "skipped", "todo"):
+              matches = re.findall(rf"^# {key} (\d+)$", log, re.MULTILINE)
+              if not matches:
+                  raise SystemExit(f"Missing TAP summary: {key}")
+              counts[key] = int(matches[-1])
+          if not (counts["tests"] > 0 and counts["tests"] == counts["pass"]
+                  and all(counts[key] == 0 for key in ("fail", "cancelled", "skipped", "todo"))):
+              raise SystemExit(f"Incomplete native acceptance: {counts}")
+          print(f"Full native acceptance: {counts}")
+          PY
           node scripts/verify-inventory.mjs
       - uses: actions/upload-artifact@v4
         if: always()
