@@ -2072,8 +2072,9 @@
     {
       "origin": "Independent Workbench research-selection implementation; existing application rights retained",
       "path": "tests/research-selection-browser.test.mjs",
-      "sha256": "e33949e0f0183ff22af314786153bb2a77e2d7b9458126d213f9a96e7553c5b2",
-      "bytes": 7024
+      "sha256": "7de8342f37ae8bfbe27d2eca77d43a0e7d264005ccecf6b3889c1f9d3c871f64",
+      "bytes": 7047,
+      "portfolio_audit_previous_sha256": "e33949e0f0183ff22af314786153bb2a77e2d7b9458126d213f9a96e7553c5b2"
     },
     {
       "origin": "Independent Workbench research-selection implementation; existing application rights retained",
@@ -2090,10 +2091,11 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "tests/semantic-explorer-browser.test.mjs",
-      "sha256": "0e7efa13bf1333f43e54435b7e7c6ceb78188f94a2921dcd287263b7a9896950",
-      "bytes": 11018,
+      "sha256": "9cf72f4bb8e3084e24974fd25aab06c1eaacce7815c6d1574e39440cfd80ab9a",
+      "bytes": 11041,
       "semantic_exploration_previous_sha256": "026bf68b338905a4460496c18e857ce03e08e3c792998f8a9cdad0a4193f1766",
-      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained"
+      "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained",
+      "portfolio_audit_previous_sha256": "0e7efa13bf1333f43e54435b7e7c6ceb78188f94a2921dcd287263b7a9896950"
     },
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
@@ -2114,9 +2116,10 @@
     {
       "path": "tests/showcase-browser.test.mjs",
       "origin": "Original TACITUS context explorer, documentation or verification authored for this project",
-      "sha256": "b5c689a8de1efa3f89cf2dc5041b1ae1b18b90715709b3a890759de7c7ec80eb",
-      "bytes": 5779,
-      "keyboard_access_previous_sha256": "865e875459b1eef0a0d82fed06781d5496f0bf232c51460f3dcb99a36ffaaab0"
+      "sha256": "f9a714b254c7e5ae420a79c24b52a76021cbed6579790ca9c534e490b1ae3e49",
+      "bytes": 5802,
+      "keyboard_access_previous_sha256": "865e875459b1eef0a0d82fed06781d5496f0bf232c51460f3dcb99a36ffaaab0",
+      "portfolio_audit_previous_sha256": "b5c689a8de1efa3f89cf2dc5041b1ae1b18b90715709b3a890759de7c7ec80eb"
     },
     {
       "path": "tsconfig.json",
