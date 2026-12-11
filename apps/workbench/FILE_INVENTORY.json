@@ -204,13 +204,13 @@
     {
       "path": "package-lock.json",
       "origin": "Fresh npm official-registry resolution in this cloud; no private website lockfile",
-      "sha256": "7c20cde4471bc081d4eeba6f81e240cdf4442f37d90a56c78aa3f75e0e2c30cc",
-      "bytes": 31689,
+      "sha256": "ef8117b95941193afa481bc277c775561cbc8f4e28191a22b60291aa17494871",
+      "bytes": 31943,
       "portfolio_audit_previous_sha256": "a62c2e489f9a86cf900e1ea73b7537f1572a2de54cd46519f3d827142a913da9"
     },
     {
       "path": "package.json",
-      "sha256": "f55cf0d388e62287c00af6a9290e42588baa1f799b7769e24d1cb1dec425cb4b",
+      "sha256": "351a267ba1f4a4102673a1f7fc5b81b168a1210050f67e6f317f4d80465ba6cc",
       "bytes": 917,
       "origin": "Independently authored in task-owned standalone directory",
       "v2_changed_from_sha256": "13454bd5207e3ad225a802ad4a3f24fe1c09120602901fb57dc0065ad62a9985",
