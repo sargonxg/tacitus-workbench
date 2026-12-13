@@ -4,7 +4,7 @@ New, eligible original workbench material is supplied without an open-source lic
 
 This notice does not revoke or narrow existing third-party permissions:
 
-- The separately pinned TACITUS/EdgeQuake Rust dependency is Apache-2.0. Its source-span patch in `patches/` modifies that core and is also supplied under Apache-2.0. Retain `notices/core/LICENSE` and `notices/core/NOTICE-TACITUS.md`.
+- The TACITUS/EdgeQuake Rust snapshot in `vendor/capsule-core/` retains the Apache-2.0 license, upstream attribution and notices included there. Its source-span patch in `patches/` modifies that core and is also supplied under Apache-2.0. Retain `notices/core/LICENSE` and `notices/core/NOTICE-TACITUS.md`.
 - Existing CC0 synthetic fixtures remain CC0 where identified by their original notices.
 - Public-domain source texts remain public domain in applicable jurisdictions. Source editions, translations, trademarks and redistribution notices require their own provenance records.
 - Any future source collection must retain its specific RIGHTS and source notices. This repository's commercial policy cannot make underlying public-domain material exclusive.
