@@ -48,9 +48,9 @@ Inspect a policy context without losing the passages, qualifications and omissio
 
 The static viewer also has a separate **[Research selection](apps/workbench/docs/research-selection-reader.md)** mode. Open a bounded packet from the [Middle East historical atlas](https://github.com/sargonxg/Syria-political-analysis/blob/main/docs/historical-atlas.md), inspect original event fields or annual country values, and export the imported bytes unchanged. Source-kit selections and native Context JSON remain different formats; opening either performs no model generation.
 
-[TACITUS](https://tacitus.me) is an independent project building AI data infrastructure for policy and political analysis. [PRAXIS](https://praxis.tacitus.me), its agentic workspace, is paused; sign-in remains invitation-only, AI generation and paid upgrades are unavailable, and public demonstrations remain available. This standalone local tool is separate from those services and from the [capsule core's bounded developer workflow](https://github.com/sargonxg/tacitus-political-policy-second-brain/blob/main/docs/tacitus/LOCAL_CAPSULE_RELEASE.md).
+The [native build](docs/CORE_INTEGRATION.md) uses a verified source snapshot included in this checkout. You can review a policy draft in the static viewer without Rust, a database or a hosted account.
 
-Published main includes the reviewed standalone interface from PR3 `5766d1cb3472f85d6ed702728295349e99641520` and example directories from PR1 `dd9dc217f8b839b2b00bf645b62bfb8272ee6146` and PR2 `9ed66eef932fee3b8888fcfed4ed582b0123c133`, integrated through PR4 and PR5. PR6 adds the operational architecture. Current builds pin merged core `6bbdb0764b2bc7d7b05804c79ce9b5505c3bfc95`; historical verification reports describe the checkpoints tested at the time. The existing v0.1.0 tag is unchanged.
+Published main includes the reviewed standalone interface from PR3 `5766d1cb3472f85d6ed702728295349e99641520` and example directories from PR1 `dd9dc217f8b839b2b00bf645b62bfb8272ee6146` and PR2 `9ed66eef932fee3b8888fcfed4ed582b0123c133`, integrated through PR4 and PR5. PR6 adds the operational architecture. The bundled libraries come from core revision `6bbdb0764b2bc7d7b05804c79ce9b5505c3bfc95`; historical verification reports describe the checkpoints tested at the time. The existing v0.1.0 tag is unchanged.
 
 See [operational architecture and release readiness](docs/OPERATIONAL_ARCHITECTURE.md) for the implemented flow, independent review responsibilities, release gates and proposed matched evaluation.
 
@@ -134,7 +134,7 @@ Open `http://127.0.0.1:4317`. Keep the terminal open; stop it with Ctrl-C before
 
 ## Build and run the live core
 
-This implemented local path needs Rust 1.95.0 through the official rustup distribution, Python 3.11+, Git and `sha256sum`. Keep Cargo on PATH. The 5 November check did not build or execute the core because Cargo is absent; the earlier native receipts below retain their original dates and scope. From the repository root, choose a new absolute output directory:
+Use Rust 1.95.0 through rustup, Python 3.11+ and `sha256sum`. The first build needs access to crates.io. The script verifies the bundled files before preparing a new workspace. From the repository root, choose a new absolute output directory.
 
 ```sh
 cd "$TACITUS_WORKBENCH_ROOT"

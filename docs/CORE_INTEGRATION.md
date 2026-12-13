@@ -1,22 +1,25 @@
-# TACITUS workbench core dependency
+# Build the Workbench native helpers
 
-The application consumes a separately pinned Apache-2.0 core; application licensing does not replace the core's LICENSE or NOTICE-TACITUS.md, source-specific notices, or public-domain rights.
+The static viewer needs no Rust toolchain. For native ZIP inspection and authoring, Workbench ships the four Apache-2.0 libraries it uses, their tests, two lockfiles, the workspace preparation script, a synthetic example and the version 2 schema. The files come from `sargonxg/tacitus-political-policy-second-brain` at `6bbdb0764b2bc7d7b05804c79ce9b5505c3bfc95`. They retain their [license](../vendor/capsule-core/LICENSE), [notices](../vendor/capsule-core/NOTICE-TACITUS.md) and [EdgeQuake attribution](../vendor/capsule-core/UPSTREAM.md).
 
-## Reproduce the reviewed candidate
+## Verify a checkout
 
-Prerequisites: Git, Python 3.11+, Rust 1.95.0, and access to official crates.io for the initial locked dependency fetch. No PDFium, full EdgeQuake application, Docker, model account, or paid inference is required for this capsule-only build.
+From the Workbench root with Python 3.11 or later, check the complete [file list and digests](../vendor/capsule-core.json). The second command creates a fresh directory and verifies the smaller dependency set against the upstream lock. Both commands run offline.
 
 ```sh
-git clone https://github.com/sargonxg/tacitus-political-policy-second-brain.git core
-cd core
-git checkout 6bbdb0764b2bc7d7b05804c79ce9b5505c3bfc95
-python3 scripts/prepare-capsule-workspace.py ../core-build
-cd ../core-build
-cargo +1.95.0 test --locked
-cargo +1.95.0 build --locked -p tacitus-analysis --example knowledge_capture
+python3 -I scripts/verify-core.py
+python3 -I vendor/capsule-core/scripts/prepare-capsule-workspace.py ../core-review
 ```
 
-The preparation output must be a new path. The merged commit already includes the source-span fix; do not apply the historical patch again. The preserved historical patch SHA-256 is `5dbf6a9c000b7a381601063115c9b08d4b509d239b7edd9d2c4b0067f3856611`. Reviewed resulting `knowledge_capture.rs` SHA-256 is `b4a520566ec6d39179283fae3afe8ad330d0595b08ad9eebf9c99539cf7d9662`. Compiler/platform can change executable bytes; source pins and actual tests are the reproducibility contract.
+## Compile and test
+
+Use Bash, rustup with Rust 1.95.0, `sha256sum` and a new absolute directory. Cargo needs crates.io access on the first build. The script repeats the integrity checks, adds the two Workbench examples, runs the locked tests and builds all three helpers.
+
+```sh
+bash scripts/build-core.sh "$PWD/../workbench-native"
+```
+
+To update the snapshot, review the new upstream changes and licenses, refresh the file list from that revision and run native acceptance. Never regenerate the manifest as a response to an unexplained mismatch. Digests detect changes relative to a trusted checkout. They do not authenticate its publisher.
 
 ## Runtime protocol
 
