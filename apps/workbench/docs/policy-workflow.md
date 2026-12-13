@@ -6,6 +6,12 @@ The example contains an actual two-step Cloudflare model run from 10 November 20
 
 ![Actual policy briefing and exact evidence](images/policy-workflow-desktop.png)
 
+## Find the second timetable
+
+Select the third item of the recorded Syria example. The draft repeats the six-month governance target. In the same paragraph, the Council also expressed support for elections under the new constitution **within 18 months**. Workbench highlights those words and asks the reader to check whether the brief needs a revision.
+
+The cue compares explicit English phrases such as “within 18 months” and “within a target of six months” against the individual draft item, ignoring capitalization and whitespace. It covers digits and a limited set of number words. A paraphrase can trigger the cue. A matching interval can still refer to the wrong event. Dates, implicit deadlines and other languages require manual review. The cue leaves the original checks, quotations and exported bytes untouched.
+
 ## What to inspect
 
 - Select a draft item to read its exact supporting quotations, proposed interpretations and qualifications.
