@@ -19,3 +19,23 @@ export async function inspectPolicyWorkflow(raw){
  ensure(v.graph&&array(v.graph.nodes,1000)&&array(v.graph.edges,3000),'Missing bounded graph.');const graphIds=new Set();for(const n of v.graph.nodes){ensure(text(n.id,200)&&text(n.kind,100)&&!graphIds.has(n.id),'Invalid graph node.');graphIds.add(n.id);}for(const e of v.graph.edges)ensure(graphIds.has(e.source)&&graphIds.has(e.target)&&text(e.relation,100),'Graph endpoint missing.');
  return {value:v,raw};
 }
+
+// Display-only comparison. Keep the recorded source material and the draft bytes intact.
+// Limit this cue to explicit English intervals, and leave paraphrases to a reviewer.
+const interval = /\bwithin\s+(?:a\s+target\s+of\s+)?(?:\d{1,6}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|eighteen|twenty-four)\s+(?:hours?|days?|weeks?|months?|years?)\b/giu;
+const foldSpacing = text => text.replace(/\s+/gu, ' ').toLowerCase();
+
+export function unmatchedIntervals(item) {
+  const present = new Set(Array.from(item.text.matchAll(interval), m => foldSpacing(m[0])));
+  const findings = [];
+  for (const statement of item.evidence) {
+    const seen = new Set();
+    for (const match of statement.quote.matchAll(interval)) {
+      const key = foldSpacing(match[0]);
+      if (seen.has(key) || present.has(key)) continue;
+      seen.add(key);
+      findings.push({ statementId: statement.id, phrase: match[0], offset: match.index });
+    }
+  }
+  return findings;
+}

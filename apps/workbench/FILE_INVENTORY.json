@@ -140,8 +140,8 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "docs/policy-workflow.md",
-      "sha256": "1de12c4b36c5f2c4f2b8843766f35ad5b59c87a979a421527222a42745c6fbc3",
-      "bytes": 2523,
+      "sha256": "a85a1e5b21699929d4937741cf9aa8d878758837edee209edeab51dd32b99882",
+      "bytes": 3354,
       "semantic_exploration_previous_sha256": "b0e24493af0af8a263bcbd3a96a0ed782fa50986c53c06282af80e08a9000695",
       "semantic_exploration_note": "Updated for source-derived semantic exploration and bounded Context Capsule preparation; previous provenance and rights retained"
     },
@@ -1531,8 +1531,8 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "scripts/verify-policy-workflow.py",
-      "sha256": "08a1968acc5d1dc215e69caad6dbc413044b4ba8ccfdef36501fe577d286a641",
-      "bytes": 2803
+      "sha256": "7a7558047c1328e9ba7d3eb675d1cd4acd34b8499ce47ffbcf33e90e1ce49ae4",
+      "bytes": 3028
     },
     {
       "path": "server/index.mjs",
@@ -1834,20 +1834,20 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "src/policyWorkflow.css",
-      "sha256": "fc17b9719af2c38f386c5964a799e04fdfe6c9ff9fa777caa6db022a73c9b8fa",
-      "bytes": 2696
+      "sha256": "5508fbb40d1c1b84a87c991465219ebc4be8e44efccfb3daddff57b02b8b2258",
+      "bytes": 3168
     },
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "src/policyWorkflow.mjs",
-      "sha256": "94c5bf0ff0c13db478452308a8088502a6d207f60e95204b9f6341a896691340",
-      "bytes": 3778
+      "sha256": "fed59c6f2082a9dfab309b495bd934231fb8a14b9c31d51ee13fcbb5b5d34320",
+      "bytes": 4753
     },
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "src/PolicyWorkflow.tsx",
-      "sha256": "3c0ffcccbf4939942c68a7382f8ed51782a5528c650754dadf702981511e6534",
-      "bytes": 5988
+      "sha256": "8735b61c2af7b1b1b2c0d010c0a6f3eccbddc8060b608cdd15f3ffd73297c136",
+      "bytes": 6990
     },
     {
       "path": "src/ProductGuide.css",
@@ -2060,8 +2060,8 @@
     {
       "origin": "Independent Workbench semantic exploration implementation or actual UI verification; existing application rights retained",
       "path": "tests/policy-workflow.test.mjs",
-      "sha256": "12432b8c50610dcbfdb6fe4636697da2e66a8d158865920d3274eb9e36c7aada",
-      "bytes": 1703
+      "sha256": "c69e8c900cbb25c85b810d0a86b253fafd5b576c25a90c2d17402d460ed301ee",
+      "bytes": 3386
     },
     {
       "path": "tests/query-contract.test.mjs",
